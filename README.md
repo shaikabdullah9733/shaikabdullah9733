@@ -7,7 +7,7 @@ I'm an aspiring Data Analyst passionate about transforming raw data into meaning
 - 🎓 B.Tech in Mechanical Engineering (2024)
 - 📍 Hyderabad, India
 - 💻 Interested in Data Analytics and Business Intelligence
-- 📊 Practicing SQL, Excel, Power BI, and Python
+- 📊 Advanced Excel,SQL, Power BI, and Python
 - 🚀 Building practical projects to strengthen my analytical skills
 
 ## 🛠️ Technical Skills
